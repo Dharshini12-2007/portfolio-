@@ -1,0 +1,11 @@
+PERFORMANCE
+
+Lazy Loading Images
+
+Optimized CSS
+
+Optimized JavaScript
+
+Clean Code
+
+Well Commented

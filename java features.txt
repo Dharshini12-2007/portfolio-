@@ -1,0 +1,23 @@
+JAVASCRIPT FEATURES
+
+Sticky Navbar
+
+Dark Mode
+
+Mobile Menu
+
+Scroll Reveal Animation
+
+Animated Counters
+
+Typing Effect
+
+Image Lightbox
+
+Smooth Scrolling
+
+Active Navigation
+
+Form Validation
+
+Back To Top

@@ -1,0 +1,21 @@
+CSS FEATURES
+
+CSS Variables
+
+Flexbox
+
+CSS Grid
+
+Glassmorphism
+
+Gradient Buttons
+
+Hover Effects
+
+Animations
+
+Media Queries
+
+Custom Scrollbar
+
+Responsive Design

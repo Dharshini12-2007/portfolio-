@@ -1,0 +1,23 @@
+OUTPUT FORMAT
+
+Generate ONLY ONE FILE at a time.
+
+First generate:
+
+index.html
+
+Wait until I say:
+
+Continue
+
+Then generate:
+
+style.css
+
+Wait again.
+
+Finally generate:
+
+script.js
+
+The code should be production-ready, professional, responsive, and easy to customize.

@@ -1,0 +1,245 @@
+SECTIONS
+
+1. Sticky Navigation
+
+Logo
+
+Home
+
+About
+
+Services
+
+Packages
+
+Gallery
+
+Testimonials
+
+Contact
+
+Book Appointment Button
+
+Dark Mode Toggle
+
+========================================
+
+2. Hero Section
+
+Large Beauty Banner
+Business Name
+
+Tagline
+
+Description
+
+Book Appointment Button
+
+Explore Services Button
+
+Animated Text
+
+========================================
+
+3. About
+
+Owner Introduction
+
+Business Story
+
+Mission
+
+Vision
+
+Experience
+
+Statistics
+
+Happy Clients
+
+Years Experience
+
+Treatments
+
+Awards
+
+========================================
+
+4. Services
+
+Create modern service cards.
+
+Include:
+
+Bridal Makeup
+
+Party Makeup
+
+Hair Cut
+
+Hair Coloring
+
+Hair Spa
+
+Facial
+
+Threading
+
+Waxing
+
+Manicure
+
+Pedicure
+
+Skin Care
+
+Nail Art
+
+Mehendi
+
+Spa
+
+Hair Treatment
+
+Each card contains
+
+Image
+
+Icon
+
+Title
+
+Description
+
+Price
+
+Book Button
+
+========================================
+
+5. Beauty Packages
+
+Silver Package
+
+Gold Package
+
+Diamond Package
+
+Bridal Package
+
+Premium Membership
+
+Include
+
+Features
+
+Price
+
+Book Now Button
+
+========================================
+
+6. Gallery
+
+Responsive Image Grid
+
+Hover Animation
+
+Lightbox Placeholder
+
+========================================
+
+7. Team
+
+Owner
+
+Senior Beautician
+
+Hair Stylist
+
+Makeup Artist
+
+Skin Specialist
+
+Each includes
+
+Photo
+
+Name
+
+Role
+
+Experience
+
+Social Icons
+
+========================================
+
+8. Testimonials
+
+Customer Photo
+
+Name
+
+5-Star Rating
+
+Review
+
+Slider
+
+========================================
+
+9. Appointment Form
+
+Name
+
+Phone
+
+Email
+
+Service
+
+Date
+
+Time
+
+Message
+
+Book Appointment Button
+
+========================================
+
+10. Contact
+
+Address
+
+Phone
+
+Email
+
+WhatsApp
+
+Business Hours
+
+Google Map Placeholder
+
+Social Media Icons
+
+========================================
+
+11. Footer
+
+Logo
+
+Quick Links
+
+Services
+
+Newsletter
+
+Copyright
+
+Back to Top Button
+
+
+

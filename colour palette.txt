@@ -1,0 +1,17 @@
+COLOR PALETTE
+
+Primary
+#E91E63
+
+Secondary
+#F8BBD0
+
+Accent
+#FFD700
+
+Background
+#FFF8FA
+
+Dark
+#222222
+
